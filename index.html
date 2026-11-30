@@ -189,13 +189,14 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 @keyframes flipbadge{0%,38%{transform:rotateY(0deg)}50%,88%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
 @media(prefers-reduced-motion:reduce){.flip-in{animation:none}}
 .brand b{display:block;font-size:1.08rem;color:#0f172a;line-height:1.2}
-.brand small{color:var(--muted);font-size:.78rem}
+.brand small{color:var(--muted);font-size:.78rem;white-space:nowrap}
 .nav{display:flex;gap:22px;font-weight:600;font-size:.93rem;color:#334155}
 .nav a{white-space:nowrap}
 .nav a:hover{color:var(--primary)}
 .hdr-cta{display:flex;gap:10px;align-items:center}
+.hdr-cta .btn-accent{white-space:nowrap}
 .hdr-call{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--primary);white-space:nowrap}
-@media(max-width:1150px){.nav{gap:16px;font-size:.88rem}.hdr-call{display:none}}
+@media(max-width:1280px){.nav{gap:15px;font-size:.86rem}.hdr-call{display:none}}
 .burger{display:none;background:none;border:0;cursor:pointer;color:var(--primary)}
 
 /* hero */
