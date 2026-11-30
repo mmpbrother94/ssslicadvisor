@@ -124,6 +124,47 @@ h2{font-size:clamp(1.6rem,2.8vw,2.15rem);font-weight:800;margin-bottom:10px}
 .refer-cta .btn{width:100%;background:#25D366;color:#063b1d}
 .refer-cta .btn:hover{background:#1ebe5a}
 @media(max-width:760px){.refer-card{grid-template-columns:1fr;padding:32px 22px;gap:24px}}
+/* ===== Calculator ===== */
+.calc{display:grid;grid-template-columns:1fr 1fr;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.calc-in{padding:34px 32px;background:#fff}
+.calc-in .fld{margin-bottom:18px}
+.calc-lbl{display:block;font-weight:700;font-size:.9rem;margin-bottom:8px;color:#0f172a}
+.calc-in input[type=number]{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:1rem}
+.calc-in input[type=number]:focus{outline:none;border-color:var(--accent)}
+.calc-range{width:100%;accent-color:var(--accent)}
+.calc-out{padding:34px 32px;background:linear-gradient(140deg,var(--primary),var(--primary-dark));color:#fff;display:flex;flex-direction:column;justify-content:center}
+.calc-out .co-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px dashed rgba(255,255,255,.22)}
+.calc-out .co-row span{color:#cbd5e1;font-size:.92rem}
+.calc-out .co-row b{font-size:1.25rem;font-weight:800;white-space:nowrap}
+.calc-out .co-big b{font-size:2rem;color:#f9b65f}
+.calc-out .btn{margin-top:22px;background:#25D366;color:#063b1d}
+.calc-out .btn:hover{background:#1ebe5a}
+.calc-note{font-size:.76rem;color:#aebfd8;margin-top:14px;line-height:1.55}
+@media(max-width:760px){.calc{grid-template-columns:1fr}}
+/* ===== Review / reminder band ===== */
+.rvw{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.rvw-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 28px;box-shadow:var(--shadow)}
+.rvw-card .ic{width:54px;height:54px;border-radius:14px;background:var(--soft);color:var(--primary);display:grid;place-items:center;margin-bottom:16px}
+.rvw-card .ic svg{width:28px;height:28px}
+.rvw-card h3{font-size:1.25rem;margin-bottom:8px}
+.rvw-card p{color:var(--muted);margin-bottom:18px;font-size:.98rem}
+.claim-badge{display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:1px solid #a7f3d0;border-radius:14px;padding:18px 22px;margin-top:26px}
+.claim-badge .pc{font-size:2rem;font-weight:800;color:#059669;line-height:1;flex:none}
+.claim-badge div small{color:#065f46;font-size:.86rem;line-height:1.5}
+.claim-badge div b{display:block;color:#064e3b;margin-bottom:2px}
+@media(max-width:700px){.rvw{grid-template-columns:1fr}.claim-badge{flex-direction:column;text-align:center}}
+/* ===== Tips ===== */
+.tips{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tip{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 20px;transition:.2s}
+.tip:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tip .ic{width:46px;height:46px;border-radius:12px;background:var(--primary);color:#fff;display:grid;place-items:center;margin-bottom:14px}
+.tip h3{font-size:1.05rem;margin-bottom:7px}
+.tip p{color:var(--muted);font-size:.9rem}
+@media(max-width:900px){.tips{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tips{grid-template-columns:1fr}}
+/* save contact */
+button.c-row.save{width:100%;text-align:left;background:var(--soft);border:1px dashed #c7d2e2;cursor:pointer;font-family:inherit}
+button.c-row.save:hover{border-color:var(--accent);background:#fff}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 /* top strip */
@@ -577,7 +618,7 @@ footer .brand b{color:#fff}
 <header><div class="wrap">
   <a href="#" class="brand"><div class="logo-flip" aria-label="LIC – Life Insurance Corporation of India" role="img"><div class="flip-in"><span class="ff front"></span><span class="ff back"></span></div></div><div><b>Shiv Sharan Sah</b><small>LIC Insurance Advisor · Since 2005</small></div></a>
   <nav class="nav" id="nav">
-    <a href="#plans">Plans</a><a href="#services">Services</a><a href="#about">About</a><a href="#awards">Awards</a><a href="#reviews">Reviews</a><a href="#meeting">Meeting</a><a href="#how">How It Works</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
+    <a href="#plans">Plans</a><a href="#services">Services</a><a href="#calculator">Calculator</a><a href="#about">About</a><a href="#awards">Awards</a><a href="#reviews">Reviews</a><a href="#meeting">Meeting</a><a href="#how">How It Works</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
   </nav>
   <div class="hdr-cta">
     <a href="tel:+918210127616" class="hdr-call"><svg class="i"><use href="#phone"/></svg>82101 27616</a>
@@ -649,6 +690,47 @@ footer .brand b{color:#fff}
 </div></section>
 
 <!-- ABOUT -->
+<!-- CALCULATOR -->
+<section id="calculator"><div class="wrap">
+  <div class="sec-head center"><span class="kicker">PLAN FOR YOUR FUTURE</span><h2>LIC savings &amp; maturity calculator</h2><p>See an indicative estimate of how your savings could grow. Then get an exact, personalised illustration from me &mdash; completely free.</p></div>
+  <div class="calc">
+    <div class="calc-in">
+      <div class="fld"><label class="calc-lbl" for="cPrem">Yearly amount you can invest (₹)</label><input id="cPrem" type="number" min="1000" step="1000" value="25000" inputmode="numeric"></div>
+      <div class="fld"><label class="calc-lbl" for="cTerm">Policy term: <b id="cTermVal">20</b> years</label><input id="cTerm" class="calc-range" type="range" min="5" max="35" step="1" value="20"></div>
+      <div class="fld"><label class="calc-lbl" for="cAge">Your age</label><input id="cAge" type="number" min="18" max="70" value="30" inputmode="numeric"></div>
+    </div>
+    <div class="calc-out">
+      <div class="co-row"><span>Total you invest</span><b id="cInvest">₹5,00,000</b></div>
+      <div class="co-row co-big"><span>Estimated maturity value</span><b id="cMat">₹9,00,000</b></div>
+      <a id="cWa" href="https://wa.me/918210127616" target="_blank" rel="noopener" class="btn"><svg class="i"><use href="#arrow"/></svg>Get my exact illustration</a>
+      <p class="calc-note">Indicative estimate only, based on an assumed ~6% annualised growth for illustration. Actual LIC maturity depends on the chosen plan, bonus and final additional bonus &mdash; I&rsquo;ll share an exact, plan-wise illustration for you.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- POLICY REVIEW + REMINDERS -->
+<section class="bg-soft" id="review"><div class="wrap">
+  <div class="sec-head center"><span class="kicker">ALREADY HAVE POLICIES?</span><h2>Free policy review &amp; premium reminders</h2><p>Many families are quietly over-paying or under-covered without knowing it. Let me check &mdash; at no cost, and with no pressure.</p></div>
+  <div class="rvw">
+    <div class="rvw-card">
+      <div class="ic"><svg class="i"><use href="#file"/></svg></div>
+      <h3>Free policy review</h3>
+      <p>Share your existing LIC (or other) policy details and I&rsquo;ll check whether your cover is enough, if anything is lapsing, and whether a better plan fits your goals &mdash; honestly.</p>
+      <a href="https://wa.me/918210127616?text=Namaste%20Sir%2C%20I%20want%20a%20free%20review%20of%20my%20existing%20policies." target="_blank" rel="noopener" class="btn btn-primary"><svg class="i"><use href="#shield"/></svg>Get a free review</a>
+    </div>
+    <div class="rvw-card">
+      <div class="ic"><svg class="i"><use href="#cal"/></svg></div>
+      <h3>Never miss a premium</h3>
+      <p>A lapsed policy loses its benefits. Get a friendly WhatsApp reminder before every premium due date, so your cover and bonus always stay safe and active.</p>
+      <a href="https://wa.me/918210127616?text=Namaste%20Sir%2C%20please%20add%20me%20for%20premium%20due-date%20reminders." target="_blank" rel="noopener" class="btn btn-primary"><svg class="i"><use href="#phone"/></svg>Set up reminders</a>
+    </div>
+  </div>
+  <div class="claim-badge">
+    <div class="pc">98%+</div>
+    <div><b>LIC&rsquo;s claim settlement strength</b><small>LIC settles the vast majority of genuine claims every year &mdash; and I personally guide your family through the entire process when it matters most.</small></div>
+  </div>
+</div></section>
+
 <section class="bg-soft" id="about"><div class="wrap about">
   <div class="about-photo">
     <div class="ph hover-gallery" id="aboutGallery">
@@ -861,6 +943,17 @@ footer .brand b{color:#fff}
 </div></section>
 
 <!-- FAQ -->
+<!-- TIPS -->
+<section id="tips"><div class="wrap">
+  <div class="sec-head center"><span class="kicker">KNOW BEFORE YOU BUY</span><h2>Simple insurance tips that save you money</h2><p>A little knowledge goes a long way. Here are things every family should know.</p></div>
+  <div class="tips">
+    <div class="tip"><div class="ic"><svg class="i"><use href="#piggy"/></svg></div><h3>Save tax under 80C</h3><p>LIC premiums qualify for deduction up to ₹1.5 lakh under Section 80C, and the maturity is usually tax-free under 10(10D).</p></div>
+    <div class="tip"><div class="ic"><svg class="i"><use href="#trend"/></svg></div><h3>Start early, pay less</h3><p>The younger you buy, the lower your premium stays &mdash; for the whole policy. Even a few years make a real difference.</p></div>
+    <div class="tip"><div class="ic"><svg class="i"><use href="#shield"/></svg></div><h3>Cover before saving</h3><p>Secure enough life cover first, then add savings plans. Protection is the foundation everything else stands on.</p></div>
+    <div class="tip"><div class="ic"><svg class="i"><use href="#hand"/></svg></div><h3>Keep the policy alive</h3><p>Never let a policy lapse. If it already has, it can often be revived &mdash; I&rsquo;ll help you restore your cover and bonuses.</p></div>
+  </div>
+</div></section>
+
 <section class="bg-soft" id="faq"><div class="wrap">
   <div class="sec-head center"><span class="kicker">FAQs</span><h2>Frequently asked questions</h2></div>
   <div class="faq">
@@ -925,6 +1018,7 @@ footer .brand b{color:#fff}
       <a class="c-row" href="mailto:shivsharansah1985@gmail.com"><div class="ic"><svg class="i"><use href="#mail"/></svg></div><div><small>Email</small><b>shivsharansah1985@gmail.com</b></div></a>
       <div class="c-row"><div class="ic"><svg class="i"><use href="#pin"/></svg></div><div><small>Office address</small><b>LIC Office, Garhbanaili, Purnea, Bihar</b><a href="https://maps.app.goo.gl/PzA8uTWbN3SH98F8A" target="_blank" rel="noopener" style="display:block;color:var(--accent-dark);font-weight:700;font-size:.85rem;margin-top:4px">Get directions →</a></div></div>
       <div class="c-row"><div class="ic"><svg class="i"><use href="#home"/></svg></div><div><small>LIC branch</small><b>Gulabbagh Branch, Bhagalpur Division · Code 00722/5001</b></div></div>
+      <button type="button" class="c-row save" onclick="saveContact()"><div class="ic"><svg class="i"><use href="#card"/></svg></div><div><small>One tap · add to phone</small><b>Save my number to your contacts</b></div></button>
     </div>
     <div class="map">
       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3589.1260310796115!2d87.5304822!3d25.8982271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eff7b4c423c6bb%3A0x57b4e14cf128d159!2sLIC%20Office%20Garhbanaili!5e0!3m2!1sen!2sin!4v1795600788090!5m2!1sen!2sin" allowfullscreen referrerpolicy="no-referrer-when-downgrade" loading="lazy" title="LIC Office Garhbanaili location on Google Maps"></iframe>
@@ -1003,6 +1097,33 @@ const WA='918210127616';
 const v=id=>{const el=document.getElementById(id);return el?el.value.trim():'';};
 function setBtn(btn,loading){if(loading){btn.dataset.html=btn.innerHTML;btn.disabled=true;btn.textContent='Please wait…';}else{btn.disabled=false;if(btn.dataset.html)btn.innerHTML=btn.dataset.html;}}
 function waLink(data,intro){const lines=Object.entries(data).map(([k,val])=>`*${k}:* ${val}`).join('\n');return 'https://wa.me/'+WA+'?text='+encodeURIComponent(intro+'\n\n'+lines);}
+/* ===== Savings / maturity calculator ===== */
+(function(){
+  const prem=document.getElementById('cPrem');if(!prem)return;
+  const term=document.getElementById('cTerm'),age=document.getElementById('cAge');
+  const tv=document.getElementById('cTermVal'),inv=document.getElementById('cInvest'),mat=document.getElementById('cMat'),wa=document.getElementById('cWa');
+  const fmt=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+  function calc(){
+    const p=Math.max(0,+prem.value||0),t=+term.value||0,r=0.06;
+    tv.textContent=t;
+    const invested=p*t;
+    const maturity=r>0?p*((Math.pow(1+r,t)-1)/r):invested;
+    inv.textContent=fmt(invested);
+    mat.textContent=fmt(maturity);
+    const msg='Namaste Sir, please share an exact LIC illustration for me.\n\n*Yearly amount:* '+fmt(p)+'\n*Term:* '+t+' years\n*Age:* '+(age.value||'-')+'\n*Indicative maturity shown:* '+fmt(maturity);
+    wa.href='https://wa.me/918210127616?text='+encodeURIComponent(msg);
+  }
+  [prem,term,age].forEach(el=>el.addEventListener('input',calc));
+  calc();
+})();
+/* ===== Save contact (vCard) ===== */
+function saveContact(){
+  const v=['BEGIN:VCARD','VERSION:3.0','N:Sah;Shiv Sharan;;;','FN:Shiv Sharan Sah','ORG:LIC of India — Insurance Advisor','TITLE:LIC Insurance Advisor','TEL;TYPE=CELL:+918210127616','EMAIL:shivsharansah1985@gmail.com','ADR;TYPE=WORK:;;LIC Office Garhbanaili;Purnea;Bihar;;India','URL:https://ssslicadvisor.in','END:VCARD'].join('\r\n');
+  const blob=new Blob([v],{type:'text/vcard;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='Shiv-Sharan-Sah-LIC-Advisor.vcf';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),2000);
+}
 function resultCard(title,msg,waHref){
   const d=document.createElement('div');d.className='form-ok';
   d.innerHTML='<div class="ok-ic"><svg class="i"><use href="#check"/></svg></div><h3></h3><p></p><a class="btn wa-btn" target="_blank" rel="noopener"><svg class="i"><use href="#phone"/></svg>Send on WhatsApp</a>';
