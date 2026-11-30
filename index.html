@@ -139,7 +139,7 @@ h2{font-size:clamp(1.6rem,2.8vw,2.15rem);font-weight:800;margin-bottom:10px}
 /* ===== Tips ===== */
 .tips{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .tip{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 20px;transition:.2s}
-.tip:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tip:hover{box-shadow:var(--shadow);border-color:#cdd9ec}
 .tip .ic{width:46px;height:46px;border-radius:12px;background:var(--primary);color:#fff;display:grid;place-items:center;margin-bottom:14px}
 .tip h3{font-size:1.05rem;margin-bottom:7px}
 .tip p{color:var(--muted);font-size:.9rem}
@@ -151,7 +151,7 @@ button.c-row.save:hover{border-color:var(--accent);background:#fff}
 /* ===== Official LIC services + safety ===== */
 .lsv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .lsv-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;transition:.2s}
-.lsv-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--accent)}
+.lsv-card:hover{box-shadow:var(--shadow);border-color:var(--accent)}
 .lsv-card .ic{width:48px;height:48px;border-radius:12px;background:var(--soft);color:var(--primary);display:grid;place-items:center;flex:none}
 .lsv-card .ic svg{width:26px;height:26px}
 .lsv-tx b{display:block;color:#0f172a}
@@ -236,7 +236,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 /* plans */
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.2s;display:flex;flex-direction:column}
-.plan:hover{box-shadow:0 14px 34px rgba(15,40,80,.12);transform:translateY(-3px)}
+.plan:hover{box-shadow:0 14px 34px rgba(15,40,80,.12)}
 .plan .ph{aspect-ratio:16/9;overflow:hidden;background:var(--soft)}
 .plan .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
 .plan:hover .ph img{transform:scale(1.04)}
@@ -291,7 +291,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 /* testimonials */
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .rev{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.2s}
-.rev:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(15,40,80,.12);border-color:#d5e0f0}
+.rev:hover{box-shadow:0 14px 34px rgba(15,40,80,.12);border-color:#d5e0f0}
 .rev .qm{color:var(--accent);font-family:Georgia,'Times New Roman',serif;font-size:3rem;line-height:.1;height:26px;font-weight:700}
 .rev blockquote{color:#475569;font-size:.96rem;line-height:1.65;flex:1;margin:18px 0}
 .rev .who{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px}
@@ -339,7 +339,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .gshow .lead{color:var(--muted);margin-bottom:24px;max-width:540px}
 .badges{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
 .store-badge{display:flex;align-items:center;gap:11px;background:#0f172a;color:#fff;border-radius:13px;padding:10px 18px;transition:.2s}
-.store-badge:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(15,23,42,.28)}
+.store-badge:hover{box-shadow:0 12px 26px rgba(15,23,42,.28)}
 .store-badge svg{width:26px;height:26px;flex:none}
 .store-badge small{display:block;font-size:.68rem;opacity:.85;line-height:1.2}
 .store-badge b{display:block;font-size:1rem;line-height:1.2}
@@ -354,7 +354,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .scol{display:grid;gap:20px}
 .scol:nth-child(2){margin-top:46px}
 .state-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 16px 22px;text-align:center;box-shadow:var(--shadow);transition:.25s}
-.state-card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(15,40,80,.16);border-color:#d7e5f7}
+.state-card:hover{box-shadow:0 20px 44px rgba(15,40,80,.16);border-color:#d7e5f7}
 .sc-ic{width:94px;height:94px;border-radius:50%;background:linear-gradient(160deg,#eef4fc,#dce8f8);display:grid;place-items:center;margin:0 auto 14px}
 .sc-ic svg{width:50px;height:50px;color:var(--primary);stroke-width:1.5}
 .state-card b{font-size:1.02rem;color:#0f172a;font-weight:600}
@@ -491,7 +491,7 @@ footer .brand b{color:#fff}
 .chip{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);padding:12px 20px;border-radius:50px;font-weight:600;font-size:.92rem}
 .chip b{color:#fdba74}
 .watch{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#0f172a;padding:10px 22px 10px 10px;border-radius:50px;font-weight:700;cursor:pointer;border:0;font-family:inherit;font-size:.95rem;transition:.25s}
-.watch:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(242,140,27,.4)}
+.watch:hover{box-shadow:0 10px 30px rgba(242,140,27,.4)}
 .watch i{width:36px;height:36px;border-radius:50%;background:var(--accent);display:grid;place-items:center}
 .watch svg{width:14px;height:14px;fill:#fff;margin-left:2px}
 .aw-showcase{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:stretch}
@@ -1027,7 +1027,7 @@ footer .brand b{color:#fff}
 <section class="bg-soft" id="lic-services"><div class="wrap">
   <div class="sec-head center"><span class="kicker">OFFICIAL LIC SERVICES</span><h2>Everything you need, in one place</h2><p>Quick links to LIC&rsquo;s official portal for payments and policy details &mdash; and I&rsquo;m always here to personally help you use them.</p></div>
   <div class="lsv">
-    <a class="lsv-card" href="https://wa.me/918210127616?text=Namaste%20Sir%2C%20I%20want%20to%20pay%20my%20LIC%20premium.%20Please%20help%20me." target="_blank" rel="noopener"><div class="ic"><svg class="i"><use href="#card"/></svg></div><div class="lsv-tx"><b>Pay premium online</b><small>I&rsquo;ll personally help you pay it</small></div></a>
+    <a class="lsv-card" href="https://wa.me/918210127616?text=Namaste%20Sir%2C%20I%20want%20to%20pay%20my%20LIC%20premium.%20Please%20help%20me." target="_blank" rel="noopener"><div class="ic"><svg class="i"><use href="#card"/></svg></div><div class="lsv-tx"><b>Pay premium online</b><small>At my office</small></div></a>
     <a class="lsv-card" href="https://licindia.in/policy-status" target="_blank" rel="noopener"><div class="ic"><svg class="i"><use href="#file"/></svg></div><div class="lsv-tx"><b>Check policy status</b><small>See if your policy is in force · ↗</small></div></a>
     <a class="lsv-card" href="https://licindia.in/grievances" target="_blank" rel="noopener"><div class="ic"><svg class="i"><use href="#shield"/></svg></div><div class="lsv-tx"><b>Grievance redressal</b><small>LIC official complaint cell · ↗</small></div></a>
   </div>
